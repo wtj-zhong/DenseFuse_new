@@ -1,0 +1,13 @@
+dataset: MSRS
+train_ir_dir: ./dataset/1
+train_vis_dir: ./dataset/2
+mode: RGB
+self_supervised: True
+self_sup_weight: 0.12
+use_spectral_attention: True
+spectral_weight: 0.6
+gradient_weight: 0.08
+total_epochs: 200
+best_epoch: 184
+best_loss: 2.267240564028422
+timestamp: 1226_13-31
